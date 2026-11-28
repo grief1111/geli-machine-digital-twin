@@ -1,0 +1,53 @@
+# ===== 压缩包 / 视频（按要求不上传）=====
+*.zip
+*.avi
+*.mp4
+*.mov
+*.gif
+
+# ===== SolidWorks 三维模型二进制 =====
+*.sldprt
+*.sldasm
+*.slddrw
+*.step
+*.stp
+*.igs
+*.iges
+*.x_t
+*.x_b
+*.SLDPRT
+*.SLDASM
+
+# ===== 博途 TIA 工程索引/缓存目录（可由工程重新生成）=====
+**/IM/SearchIndex/
+**/IM/SPL/
+**/System/
+**/XRef/
+**/Vci/
+**/AdditionalFiles/
+SWDebugLog_*.txt
+*.db
+*.idx
+*.fdt
+*.cfs
+*.tvf
+*.tis
+*.tvx
+*.prx
+*.frq
+*.fdx
+*.tvd
+*.fnm
+*.tii
+*.del
+*.gen
+*.plf
+*.pma15_0
+*.ap18
+
+# ===== 临时 / 系统文件 =====
+~$*
+desktop.ini
+Thumbs.db
+__pycache__/
+*.pyc

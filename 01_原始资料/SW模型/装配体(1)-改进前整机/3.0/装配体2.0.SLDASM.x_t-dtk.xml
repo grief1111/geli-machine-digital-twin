@@ -1,0 +1,978 @@
+<Log>
+<DtkApiVersion>223</DtkApiVersion>
+<DtkDllVersion>20220617</DtkDllVersion>
+<ProductMode>Psk</ProductMode>
+<InputFormat>SOLIDWORKS</InputFormat>
+<OutputFormat>PARASOLID</OutputFormat>
+<HealingFlag>0</HealingFlag>
+<ConfigFile>C:\Siemens\NX 2212\ugii\dtkConfig.dtk</ConfigFile>
+<FileName><![CDATA[C:\Users\29358\desktop\国机械\3.0\装配体2.0.SLDASM]]></FileName>
+<FileVersion>Official version for SolidWorks 2022</FileVersion>
+<OutPutFileName><![CDATA[C:\Users\29358\desktop\国机械\3.0\装配体2.0.SLDASM.x_t]]></OutPutFileName>
+<OutPutFileSize>27493278</OutPutFileSize>
+<bill_of_materials>
+<component_root><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\装配体2.0.SLDASM]]></path><type>Assembly</type><name><![CDATA[装配体2.0]]></name><status>dtkNoError</status><size>19074481</size><unit>Millimeters</unit><version></version></component_root>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\装配体1.SLDASM]]></path><type>Assembly</type><quantity>1</quantity><name><![CDATA[装配体1]]></name><status>dtkNoError</status><size>3123867</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\00 水箱.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[00 水箱]]></name><status>dtkNoError</status><size>572298</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\01毛刷.SLDPRT]]></path><type>Part</type><quantity>7</quantity><name><![CDATA[01毛刷]]></name><status>dtkNoError</status><size>880169</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\02  4-20x17x6－150花键轴.SLDPRT]]></path><type>Part</type><quantity>7</quantity><name><![CDATA[02  4-20x17x6－150花键轴]]></name><status>dtkNoError</status><size>218687</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\04  4-20x17x6－150花键孔.SLDPRT]]></path><type>Part</type><quantity>7</quantity><name><![CDATA[04  4-20x17x6－150花键孔]]></name><status>dtkNoError</status><size>197201</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\05  密封法兰.SLDPRT]]></path><type>Part</type><quantity>7</quantity><name><![CDATA[05  密封法兰]]></name><status>dtkNoError</status><size>152035</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\06  2mm密封橡胶板.SLDPRT]]></path><type>Part</type><quantity>7</quantity><name><![CDATA[06  2mm密封橡胶板]]></name><status>dtkNoError</status><size>95183</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\09 SK16(毛刷移动导杆座)1.SLDPRT]]></path><type>Part</type><quantity>4</quantity><name><![CDATA[09 SK16(毛刷移动导杆座)1]]></name><status>dtkNoError</status><size>126706</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\08  齿轮.SLDPRT]]></path><type>Part</type><quantity>7</quantity><name><![CDATA[08  齿轮]]></name><status>dtkNoError</status><size>464446</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\11 毛刷移动导杆1.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[11 毛刷移动导杆1]]></name><status>dtkNoError</status><size>132642</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\12  导套1.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[12  导套1]]></name><status>dtkNoError</status><size>162910</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\10 密封法兰(带轴承座）.SLDPRT]]></path><type>Part</type><quantity>7</quantity><name><![CDATA[10 密封法兰(带轴承座）]]></name><status>dtkNoError</status><size>156614</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\130\装配体5.SLDASM]]></path><type>Assembly</type><quantity>1</quantity><name><![CDATA[装配体5]]></name><status>dtkNoError</status><size>1308086</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\传送.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[传送]]></name><status>dtkNoError</status><size>353726</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\GB╱T 276-1994[两面带密封圈（接触式）的深沟球轴承[60000-2LS]6002-2LS].SLDPRT]]></path><type>Part</type><quantity>4</quantity><name><![CDATA[GB╱T 276-1994[两面带密封圈（接触式）的深沟球轴承[60000-2LS]6002-2LS]]]></name><status>dtkNoError</status><size>1347765</size><unit>Millimeters</unit><version></version></component>
+<component_internal><type>Part</type><quantity>1</quantity><name><![CDATA[零件2^装配体5]]></name><status>dtkNoError</status><unit>Millimeters</unit></component_internal>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\零件3.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[零件3]]></name><status>dtkNoError</status><size>96517</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\130\皮带2-5.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[皮带2-5]]></name><status>dtkNoError</status><size>87086</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\零件1.SLDPRT]]></path><type>Part</type><quantity>4</quantity><name><![CDATA[零件1]]></name><status>dtkNoError</status><size>128110</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\底板.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[底板]]></name><status>dtkNoError</status><size>134773</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\13  毛刷移动架1.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[13  毛刷移动架1]]></name><status>dtkNoError</status><size>250735</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\JGA25370.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[JGA25370]]></name><status>dtkNoError</status><size>90162</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\电机支架.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[电机支架]]></name><status>dtkNoError</status><size>128113</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\130\双联同步轮.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[双联同步轮]]></name><status>dtkNoError</status><size>516139</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\LYCA梅花联轴器[LYCA-2025]2.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[LYCA梅花联轴器[LYCA-2025]2]]></name><status>dtkNoError</status><size>998740</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\轴同步7.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[轴同步7]]></name><status>dtkNoError</status><size>84865</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\同步带轮电机轴.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[同步带轮电机轴]]></name><status>dtkNoError</status><size>82465</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\130\标准型梯形齿同步带轮T5型[ST5HT-20-10-dt15-A].SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[标准型梯形齿同步带轮T5型[ST5HT-20-10-dt15-A]]]></name><status>dtkNoError</status><size>460626</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\导料槽.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[导料槽]]></name><status>dtkNoError</status><size>370064</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\延长轴.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[延长轴]]></name><status>dtkNoError</status><size>81652</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\皮带3-6.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[皮带3-6]]></name><status>dtkNoError</status><size>91642</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\皮带4-7.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[皮带4-7]]></name><status>dtkNoError</status><size>76342</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\TUBE\水管.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[水管]]></name><status>dtkNoError</status><size>624730</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\0_喷头\水阀.SLDPRT]]></path><type>Part</type><quantity>18</quantity><name><![CDATA[水阀]]></name><status>dtkNoError</status><size>152314</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\TUBE\aaa07.SLDPRT]]></path><type>Part</type><quantity>6</quantity><name><![CDATA[aaa07]]></name><status>dtkNoError</status><size>249784</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\TUBE\aaa08.SLDPRT]]></path><type>Part</type><quantity>4</quantity><name><![CDATA[aaa08]]></name><status>dtkNoError</status><size>201852</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\12连接板.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[12连接板]]></name><status>dtkNoError</status><size>267882</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\装配体6.SLDASM]]></path><type>Assembly</type><quantity>1</quantity><name><![CDATA[装配体6]]></name><status>dtkNoError</status><size>1522410</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\01  WAI.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[01  WAI]]></name><status>dtkNoError</status><size>576532</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\zz07.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[zz07]]></name><status>dtkNoError</status><size>84552</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\08.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[08]]></name><status>dtkNoError</status><size>296581</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\09.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[09]]></name><status>dtkNoError</status><size>331864</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\00电机\电机.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[电机]]></name><status>dtkNoError</status><size>1630216</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\加热.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[加热]]></name><status>dtkNoError</status><size>481873</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒.SLDASM]]></path><type>Assembly</type><quantity>1</quantity><name><![CDATA[電熱棒]]></name><status>dtkNoError</status><size>544688</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[電熱棒]]></name><status>dtkNoError</status><size>60669</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\鐵氟龍.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[鐵氟龍]]></name><status>dtkNoError</status><size>90021</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4螺帽.SLDPRT]]></path><type>Part</type><quantity>8</quantity><name><![CDATA[M4螺帽]]></name><status>dtkNoError</status><size>69157</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4華司.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[M4華司]]></name><status>dtkNoError</status><size>62808</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4華司.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[M4華司]]></name><status>dtkNoError</status><size>62808</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4墊圈.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[M4墊圈]]></name><status>dtkNoError</status><size>72904</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\鐵氟龍.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[鐵氟龍]]></name><status>dtkNoError</status><size>90021</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4華司.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[M4華司]]></name><status>dtkNoError</status><size>62808</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4華司.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[M4華司]]></name><status>dtkNoError</status><size>62808</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4墊圈.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[M4墊圈]]></name><status>dtkNoError</status><size>72904</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒活動鎖.SLDASM]]></path><type>Assembly</type><quantity>3</quantity><name><![CDATA[電熱棒活動鎖]]></name><status>dtkNoError</status><size>367826</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒活動鎖.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[電熱棒活動鎖]]></name><status>dtkNoError</status><size>93634</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒活動鎖 M5螺絲.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[電熱棒活動鎖 M5螺絲]]></name><status>dtkNoError</status><size>423719</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒活動鎖.SLDASM]]></path><type>Assembly</type><quantity>1</quantity><name><![CDATA[電熱棒活動鎖]]></name><status>dtkNoError</status><size>367826</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒活動鎖.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[電熱棒活動鎖]]></name><status>dtkNoError</status><size>93634</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\底板1.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[底板1]]></name><status>dtkNoError</status><size>668991</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A].SLDASM]]></path><type>Assembly</type><quantity>1</quantity><name><![CDATA[SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]]]></name><status>dtkNoError</status><size>204858</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]_升降机.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]_升降机]]></name><status>dtkNoError</status><size>337591</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]_丝杆.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]_丝杆]]></name><status>dtkNoError</status><size>116198</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Assem1.SLDASM]]></path><type>Assembly</type><quantity>2</quantity><name><![CDATA[Assem1]]></name><status>dtkNoError</status><size>167783</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Main Block.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[Main Block]]></name><status>dtkNoError</status><size>184683</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Green End Cap.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[Green End Cap]]></name><status>dtkNoError</status><size>136750</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Red End Cap.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[Red End Cap]]></name><status>dtkNoError</status><size>133145</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Button M3x8.SLDPRT]]></path><type>Part</type><quantity>4</quantity><name><![CDATA[Button M3x8]]></name><status>dtkNoError</status><size>158062</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Rail 400mm.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[Rail 400mm]]></name><status>dtkNoError</status><size>182488</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒.SLDASM]]></path><type>Assembly</type><quantity>1</quantity><name><![CDATA[電熱棒]]></name><status>dtkNoError</status><size>544688</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[電熱棒]]></name><status>dtkNoError</status><size>60669</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\法兰盘.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[法兰盘]]></name><status>dtkNoError</status><size>93241</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\圆管.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[圆管]]></name><status>dtkNoError</status><size>159633</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\圆管1.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[圆管1]]></name><status>dtkNoError</status><size>57402</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\法兰盘45.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[法兰盘45]]></name><status>dtkNoError</status><size>94547</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\保温盖.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[保温盖]]></name><status>dtkNoError</status><size>74348</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\长铝型材.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[长铝型材]]></name><status>dtkNoError</status><size>159089</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\装配体2.1.SLDASM]]></path><type>Assembly</type><quantity>1</quantity><name><![CDATA[装配体2.1]]></name><status>dtkNoError</status><size>8689325</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\铝型材.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[铝型材]]></name><status>dtkNoError</status><size>500453</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\07.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[07]]></name><status>dtkNoError</status><size>68740</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\90DC(100W╱200W)微型直流基本型电机[90DC200GV24R16].step.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[90DC(100W╱200W)微型直流基本型电机[90DC200GV24R16].step]]></name><status>dtkNoError</status><size>244610</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\GB╱T 7813-2008[二螺柱立式轴承座(SN系列)SN 508].step.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[GB╱T 7813-2008[二螺柱立式轴承座(SN系列)SN 508].step]]></name><status>dtkNoError</status><size>299834</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\透明板.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[透明板]]></name><status>dtkNoError</status><size>230475</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\收料.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[收料]]></name><status>dtkNoError</status><size>132015</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\偏心滚筒筛.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[偏心滚筒筛]]></name><status>dtkNoError</status><size>10983653</size><unit>Millimeters</unit><version></version></component>
+<component_internal><type>Part</type><quantity>1</quantity><name><![CDATA[零件12^装配体2.0]]></name><status>dtkNoError</status><unit>Millimeters</unit></component_internal>
+<component_internal><type>Part</type><quantity>1</quantity><name><![CDATA[零件13^装配体2.0]]></name><status>dtkNoError</status><unit>Millimeters</unit></component_internal>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\铝型材0.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[铝型材0]]></name><status>dtkNoError</status><size>120516</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\11.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[11]]></name><status>dtkNoError</status><size>258788</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\SHOUJIXIANG\01.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[01]]></name><status>dtkNoError</status><size>93665</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\支板.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[支板]]></name><status>dtkNoError</status><size>97321</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\jiaqiang3.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[jiaqiang3]]></name><status>dtkNoError</status><size>153519</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\4.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[4]]></name><status>dtkNoError</status><size>281526</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\传送带.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[传送带]]></name><status>dtkNoError</status><size>12585516</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\传送带铝型材.SLDPRT]]></path><type>Part</type><quantity>2</quantity><name><![CDATA[传送带铝型材]]></name><status>dtkNoError</status><size>154590</size><unit>Millimeters</unit><version></version></component>
+<component><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\10.SLDPRT]]></path><type>Part</type><quantity>1</quantity><name><![CDATA[10]]></name><status>dtkNoError</status><size>114331</size><unit>Millimeters</unit><version></version></component>
+</bill_of_materials>
+<components_info>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\00 水箱.SLDPRT]]></path>
+<name><![CDATA[00 水箱]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\01毛刷.SLDPRT]]></path>
+<name><![CDATA[01毛刷]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\02  4-20x17x6－150花键轴.SLDPRT]]></path>
+<name><![CDATA[02  4-20x17x6－150花键轴]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\04  4-20x17x6－150花键孔.SLDPRT]]></path>
+<name><![CDATA[04  4-20x17x6－150花键孔]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\05  密封法兰.SLDPRT]]></path>
+<name><![CDATA[05  密封法兰]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\06  2mm密封橡胶板.SLDPRT]]></path>
+<name><![CDATA[06  2mm密封橡胶板]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\09 SK16(毛刷移动导杆座)1.SLDPRT]]></path>
+<name><![CDATA[09 SK16(毛刷移动导杆座)1]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\08  齿轮.SLDPRT]]></path>
+<name><![CDATA[08  齿轮]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\11 毛刷移动导杆1.SLDPRT]]></path>
+<name><![CDATA[11 毛刷移动导杆1]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\12  导套1.SLDPRT]]></path>
+<name><![CDATA[12  导套1]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\10 密封法兰(带轴承座）.SLDPRT]]></path>
+<name><![CDATA[10 密封法兰(带轴承座）]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\传送.SLDPRT]]></path>
+<name><![CDATA[传送]]></name>
+<inventory>
+<entity><count>4</count><type>PK_CLASS_body</type></entity>
+<entity><count>4</count><type>PK_CLASS_shell</type></entity>
+<entity><count>8</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\GB╱T 276-1994[两面带密封圈（接触式）的深沟球轴承[60000-2LS]6002-2LS].SLDPRT]]></path>
+<name><![CDATA[GB╱T 276-1994[两面带密封圈（接触式）的深沟球轴承[60000-2LS]6002-2LS]]]></name>
+<inventory>
+<entity><count>15</count><type>PK_CLASS_body</type></entity>
+<entity><count>16</count><type>PK_CLASS_shell</type></entity>
+<entity><count>31</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\零件3.SLDPRT]]></path>
+<name><![CDATA[零件3]]></name>
+<inventory>
+<entity><count>2</count><type>PK_CLASS_body</type></entity>
+<entity><count>2</count><type>PK_CLASS_shell</type></entity>
+<entity><count>4</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\130\皮带2-5.SLDPRT]]></path>
+<name><![CDATA[皮带2-5]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\零件1.SLDPRT]]></path>
+<name><![CDATA[零件1]]></name>
+<inventory>
+<entity><count>2</count><type>PK_CLASS_body</type></entity>
+<entity><count>2</count><type>PK_CLASS_shell</type></entity>
+<entity><count>4</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\底板.SLDPRT]]></path>
+<name><![CDATA[底板]]></name>
+<inventory>
+<entity><count>2</count><type>PK_CLASS_body</type></entity>
+<entity><count>2</count><type>PK_CLASS_shell</type></entity>
+<entity><count>4</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\13  毛刷移动架1.SLDPRT]]></path>
+<name><![CDATA[13  毛刷移动架1]]></name>
+<inventory>
+<entity><count>3</count><type>PK_CLASS_body</type></entity>
+<entity><count>11</count><type>PK_CLASS_shell</type></entity>
+<entity><count>14</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\JGA25370.SLDPRT]]></path>
+<name><![CDATA[JGA25370]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\电机支架.SLDPRT]]></path>
+<name><![CDATA[电机支架]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\130\双联同步轮.SLDPRT]]></path>
+<name><![CDATA[双联同步轮]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\LYCA梅花联轴器[LYCA-2025]2.SLDPRT]]></path>
+<name><![CDATA[LYCA梅花联轴器[LYCA-2025]2]]></name>
+<inventory>
+<entity><count>3</count><type>PK_CLASS_body</type></entity>
+<entity><count>3</count><type>PK_CLASS_shell</type></entity>
+<entity><count>6</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\轴同步7.SLDPRT]]></path>
+<name><![CDATA[轴同步7]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\同步带轮电机轴.SLDPRT]]></path>
+<name><![CDATA[同步带轮电机轴]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\130\标准型梯形齿同步带轮T5型[ST5HT-20-10-dt15-A].SLDPRT]]></path>
+<name><![CDATA[标准型梯形齿同步带轮T5型[ST5HT-20-10-dt15-A]]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\导料槽.SLDPRT]]></path>
+<name><![CDATA[导料槽]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>2</count><type>PK_CLASS_shell</type></entity>
+<entity><count>3</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\延长轴.SLDPRT]]></path>
+<name><![CDATA[延长轴]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\皮带3-6.SLDPRT]]></path>
+<name><![CDATA[皮带3-6]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\皮带4-7.SLDPRT]]></path>
+<name><![CDATA[皮带4-7]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\TUBE\水管.SLDPRT]]></path>
+<name><![CDATA[水管]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\0_喷头\水阀.SLDPRT]]></path>
+<name><![CDATA[水阀]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\TUBE\aaa07.SLDPRT]]></path>
+<name><![CDATA[aaa07]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\TUBE\aaa08.SLDPRT]]></path>
+<name><![CDATA[aaa08]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\12连接板.SLDPRT]]></path>
+<name><![CDATA[12连接板]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\01  WAI.SLDPRT]]></path>
+<name><![CDATA[01  WAI]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\zz07.SLDPRT]]></path>
+<name><![CDATA[zz07]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\08.SLDPRT]]></path>
+<name><![CDATA[08]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\09.SLDPRT]]></path>
+<name><![CDATA[09]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\00电机\电机.SLDPRT]]></path>
+<name><![CDATA[电机]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\加热.SLDPRT]]></path>
+<name><![CDATA[加热]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒.SLDPRT]]></path>
+<name><![CDATA[電熱棒]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\鐵氟龍.SLDPRT]]></path>
+<name><![CDATA[鐵氟龍]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4螺帽.SLDPRT]]></path>
+<name><![CDATA[M4螺帽]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4華司.SLDPRT]]></path>
+<name><![CDATA[M4華司]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4華司.SLDPRT]]></path>
+<name><![CDATA[M4華司]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4墊圈.SLDPRT]]></path>
+<name><![CDATA[M4墊圈]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\鐵氟龍.SLDPRT]]></path>
+<name><![CDATA[鐵氟龍]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4華司.SLDPRT]]></path>
+<name><![CDATA[M4華司]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4華司.SLDPRT]]></path>
+<name><![CDATA[M4華司]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\M4墊圈.SLDPRT]]></path>
+<name><![CDATA[M4墊圈]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒活動鎖.SLDPRT]]></path>
+<name><![CDATA[電熱棒活動鎖]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒活動鎖 M5螺絲.SLDPRT]]></path>
+<name><![CDATA[電熱棒活動鎖 M5螺絲]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒活動鎖.SLDPRT]]></path>
+<name><![CDATA[電熱棒活動鎖]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\底板1.SLDPRT]]></path>
+<name><![CDATA[底板1]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]_升降机.SLDPRT]]></path>
+<name><![CDATA[SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]_升降机]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]_丝杆.SLDPRT]]></path>
+<name><![CDATA[SWL5 丝杆升降型蜗轮丝杆升降机[SWL5TM-1AⅡ-450-Q-A]_丝杆]]></name>
+<inventory>
+<entity><count>2</count><type>PK_CLASS_body</type></entity>
+<entity><count>2</count><type>PK_CLASS_shell</type></entity>
+<entity><count>4</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Main Block.SLDPRT]]></path>
+<name><![CDATA[Main Block]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Green End Cap.SLDPRT]]></path>
+<name><![CDATA[Green End Cap]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Red End Cap.SLDPRT]]></path>
+<name><![CDATA[Red End Cap]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Button M3x8.SLDPRT]]></path>
+<name><![CDATA[Button M3x8]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\Rail 400mm.SLDPRT]]></path>
+<name><![CDATA[Rail 400mm]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\0_电热棒\電熱棒.SLDPRT]]></path>
+<name><![CDATA[電熱棒]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\法兰盘.SLDPRT]]></path>
+<name><![CDATA[法兰盘]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\圆管.SLDPRT]]></path>
+<name><![CDATA[圆管]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\圆管1.SLDPRT]]></path>
+<name><![CDATA[圆管1]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\法兰盘45.SLDPRT]]></path>
+<name><![CDATA[法兰盘45]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\保温盖.SLDPRT]]></path>
+<name><![CDATA[保温盖]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\长铝型材.SLDPRT]]></path>
+<name><![CDATA[长铝型材]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\铝型材.SLDPRT]]></path>
+<name><![CDATA[铝型材]]></name>
+<inventory>
+<entity><count>6</count><type>PK_CLASS_body</type></entity>
+<entity><count>6</count><type>PK_CLASS_shell</type></entity>
+<entity><count>12</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\07.SLDPRT]]></path>
+<name><![CDATA[07]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\90DC(100W╱200W)微型直流基本型电机[90DC200GV24R16].step.SLDPRT]]></path>
+<name><![CDATA[90DC(100W╱200W)微型直流基本型电机[90DC200GV24R16].step]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\GB╱T 7813-2008[二螺柱立式轴承座(SN系列)SN 508].step.SLDPRT]]></path>
+<name><![CDATA[GB╱T 7813-2008[二螺柱立式轴承座(SN系列)SN 508].step]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\透明板.SLDPRT]]></path>
+<name><![CDATA[透明板]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\收料.SLDPRT]]></path>
+<name><![CDATA[收料]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\偏心滚筒筛.SLDPRT]]></path>
+<name><![CDATA[偏心滚筒筛]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\AppData\Local\Temp\23224\VC\零件13^装配体2.0.SLDPRT]]></path>
+<name><![CDATA[零件13^装配体2.0]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\01(1)\01\铝型材0.SLDPRT]]></path>
+<name><![CDATA[铝型材0]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\111\11.SLDPRT]]></path>
+<name><![CDATA[11]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\03\03(3)\03\SHOUJIXIANG\01.SLDPRT]]></path>
+<name><![CDATA[01]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\支板.SLDPRT]]></path>
+<name><![CDATA[支板]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\jiaqiang3.SLDPRT]]></path>
+<name><![CDATA[jiaqiang3]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\4.SLDPRT]]></path>
+<name><![CDATA[4]]></name>
+<inventory>
+<entity><count>3</count><type>PK_CLASS_body</type></entity>
+<entity><count>3</count><type>PK_CLASS_shell</type></entity>
+<entity><count>6</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\传送带.SLDPRT]]></path>
+<name><![CDATA[传送带]]></name>
+<inventory>
+<entity><count>69</count><type>PK_CLASS_body</type></entity>
+<entity><count>73</count><type>PK_CLASS_shell</type></entity>
+<entity><count>142</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\传送带铝型材.SLDPRT]]></path>
+<name><![CDATA[传送带铝型材]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+<component>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\02\10.SLDPRT]]></path>
+<name><![CDATA[10]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+</components_info>
+<output_files_written>
+<file><path><![CDATA[C:\Users\29358\desktop\国机械\3.0\装配体2.0.SLDASM.x_t]]></path><size>27493278</size></file>
+</output_files_written>
+<inventory_writer>
+<output_file>
+<path><![CDATA[C:\Users\29358\desktop\国机械\3.0\装配体2.0.SLDASM.x_t]]></path>
+<inventory>
+<entity><count>22</count><type>10 : ASSEMBLY</type></entity>
+<entity><count>322</count><type>11 : INSTANCE</type></entity>
+<entity><count>185</count><type>12 : BODY</type></entity>
+<entity><count>398</count><type>13 : SHELL</type></entity>
+<entity><count>10757</count><type>14 : FACE</type></entity>
+<entity><count>13674</count><type>15 : LOOP</type></entity>
+<entity><count>27915</count><type>16 : EDGE</type></entity>
+<entity><count>55830</count><type>17 : HALFEDGE</type></entity>
+<entity><count>17356</count><type>18 : VERTEX</type></entity>
+<entity><count>384</count><type>19 : REGION</type></entity>
+<entity><count>17356</count><type>29 : POINT</type></entity>
+<entity><count>5123</count><type>50 : PLANE</type></entity>
+<entity><count>207</count><type>52 : CONE</type></entity>
+<entity><count>3765</count><type>51 : CYLINDER</type></entity>
+<entity><count>310</count><type>53 : SPHERE</type></entity>
+<entity><count>361</count><type>54 : TORUS</type></entity>
+<entity><count>983</count><type>61 : PARASURF</type></entity>
+<entity><count>6</count><type>BLENDING_SURF</type></entity>
+<entity><count>2</count><type>67 : SWEPT_SURF</type></entity>
+<entity><count>8429</count><type>31 : CIRCLE</type></entity>
+<entity><count>14847</count><type>30 : LINE</type></entity>
+<entity><count>338</count><type>32 : ELLIPSE</type></entity>
+<entity><count>2977</count><type>38 : INTERSECTION</type></entity>
+<entity><count>192</count><type>35 : PARACURVE</type></entity>
+<entity><count>2264</count><type>137 : SP_CURVE</type></entity>
+<entity><count>124979</count><type>DTK_PUBLICATION</type></entity>
+<entity><count>308982</count><type>TOTAL</type></entity>
+</inventory>
+</output_file>
+</inventory_writer>
+<errors>
+<error><message><![CDATA[Don't find Schema : C:\Users\29358\AppData\Local\Temp\\5ab8_26bd1d_14523224tmp.sch_txt]]></message><type><![CDATA[Schema]]></type></error>
+<error><message><![CDATA[Don't find Schema : C:\Users\29358\AppData\Local\Temp\\5ab8_26bd1d_14523224tmp.sch_txt]]></message><type><![CDATA[Schema]]></type></error>
+<error><message><![CDATA[Don't find Schema : C:\Users\29358\AppData\Local\Temp\\5ab8_26c6b2_208f23224tmp.sch_txt]]></message><type><![CDATA[Schema]]></type></error>
+<error><message><![CDATA[Don't find Schema : C:\Users\29358\AppData\Local\Temp\\5ab8_26c6b2_208f23224tmp.sch_txt]]></message><type><![CDATA[Schema]]></type></error>
+</errors>
+<information>
+<info><message><![CDATA[PsKernel version used:28.0.197]]></message><type><![CDATA[Version]]></type></info>
+<info><message><![CDATA[OK Find Schema : C:\Siemens\NX 2212\ugii\SWschema\sch_10004.s_t]]></message><type><![CDATA[Schema]]></type></info>
+</information>
+<configuration>
+<path><![CDATA[C:\Siemens\NX 2212\ugii\dtkConfig.dtk]]></path>
+<section>
+<name><![CDATA[XMT CONF]]></name>
+<config><parameter>WRITE_BODY_ATTRIBUTES</parameter><value>1</value></config>
+</section>
+<section>
+<name><![CDATA[TRANSFORMATION ENTITES]]></name>
+<config><parameter>KEEP_ASSEMBLY</parameter><value>1</value></config>
+<config><parameter>BODY_TO_NURBS</parameter><value>0</value></config>
+<config><parameter>EXPLOSE_GROUP</parameter><value>1</value></config>
+<config><parameter>MERGE_BODIES</parameter><value>0</value></config>
+</section>
+<section>
+<name><![CDATA[FILTRAGE DE DOMAINE]]></name>
+<config><parameter>COURBE_LIM_3D</parameter><value>0</value></config>
+<config><parameter>FILAIRE</parameter><value>0</value></config>
+<config><parameter>FDT</parameter><value>0</value></config>
+<config><parameter>FEATURES</parameter><value>1</value></config>
+<config><parameter>META_PARAMETERS</parameter><value>0</value></config>
+<config><parameter>REFERENTIEL</parameter><value>1</value></config>
+<config><parameter>MESH</parameter><value>1</value></config>
+<config><parameter>RENDER_INFOS</parameter><value>1</value></config>
+<config><parameter>MODEL_DISPLAY</parameter><value>1</value></config>
+<config><parameter>DRAW</parameter><value>0</value></config>
+<config><parameter>CONSTRUCT_SOLIDS</parameter><value>1</value></config>
+</section>
+<section>
+<name><![CDATA[MODIFICATION D'ATTRIBUT]]></name>
+<config><parameter>VISIBILITY</parameter><value>-1</value></config>
+<config><parameter>ASM_VISIBILITY</parameter><value>-1</value></config>
+<config><parameter>FDT_VISIBILITY</parameter><value>-1</value></config>
+</section>
+<section>
+<name><![CDATA[DIALOG BOX]]></name>
+<config><parameter>CHOOSE_AXIS</parameter><value>0</value></config>
+<config><parameter>CHOOSE_IN_CATALOG</parameter><value>-1</value></config>
+<config><parameter>CHOOSE_LAYER_FILTER</parameter><value>0</value></config>
+<config><parameter>CHOOSE_IN_ASSEMBLY_TREE</parameter><value>0</value></config>
+</section>
+<section>
+<name><![CDATA[SCISSION FICHIER]]></name>
+<config><parameter>PAR_SOLIDE</parameter><value>0</value></config>
+<config><parameter>PER_CATALOG</parameter><value>0</value></config>
+</section>
+</configuration>
+<Conversion>
+<Start>  21:50:07</Start>
+<End>  21:50:12</End>
+<Duration>5 sec</Duration>
+</Conversion>
+</Log>
