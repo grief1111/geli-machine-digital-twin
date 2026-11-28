@@ -16,12 +16,12 @@ except ImportError:
 
 # 脚本在 _工具 子目录，项目根目录为上一级
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PLC_DIR = os.path.join(ROOT, "01_原始资料", "PLC工程文档", "蛤蜊机PLC项目_20261127")
+PLC_DIR = os.path.join(ROOT, "01_PLC程序")
 OUT = os.path.join(ROOT, "MD文档合集.html")
 
 groups = [
     ("思路文档", [
-        ("蛤蜊机数字孪生改进思路", os.path.join(ROOT, "03_思路文档与产物", "蛤蜊机数字孪生改进思路.md")),
+        ("蛤蜊机数字孪生改进思路", os.path.join(ROOT, "06_思路文档", "蛤蜊机数字孪生改进思路.md")),
     ]),
     ("PLC 工程文档", [
         ("会话总结", os.path.join(PLC_DIR, "会话总结.md")),
