@@ -9,6 +9,25 @@
 02_工作提取文本/
 03_思路文档与产物/
 
+# ===== SW 模型原件暂不入库（整理定稿后按需解除对应目录并走 LFS）=====
+02_SW机械模型/parts/**/*.sldprt
+02_SW机械模型/parts/**/*.sldasm
+02_SW机械模型/parts/**/*.slddrw
+02_SW机械模型/parts/**/*.step
+02_SW机械模型/parts/**/*.stp
+02_SW机械模型/parts/**/*.igs
+02_SW机械模型/parts/**/*.iges
+02_SW机械模型/parts/**/*.x_t
+02_SW机械模型/parts/**/*.x_b
+02_SW机械模型/previous_versions/**
+!02_SW机械模型/previous_versions/**/*.md
+!02_SW机械模型/previous_versions/**/*.xml
+!02_SW机械模型/previous_versions/**/*.pdf
+02_SW机械模型/**/*.zip
+02_SW机械模型/**/*.avi
+02_SW机械模型/**/*.mp4
+02_SW机械模型/**/*.gif
+
 # ===== SolidWorks 模型二进制由 Git LFS 管理（见 .gitattributes），此处不忽略 =====
 
 # ===== 博途 TIA 工程索引/缓存目录（可由工程重新生成）=====
