@@ -9,18 +9,7 @@
 02_工作提取文本/
 03_思路文档与产物/
 
-# ===== SolidWorks 三维模型二进制 =====
-*.sldprt
-*.sldasm
-*.slddrw
-*.step
-*.stp
-*.igs
-*.iges
-*.x_t
-*.x_b
-*.SLDPRT
-*.SLDASM
+# ===== SolidWorks 模型二进制由 Git LFS 管理（见 .gitattributes），此处不忽略 =====
 
 # ===== 博途 TIA 工程索引/缓存目录（可由工程重新生成）=====
 **/IM/SearchIndex/
@@ -51,6 +40,11 @@ SWDebugLog_*.txt
 
 # ===== 临时 / 系统文件 =====
 ~$*
+*.sldbak
+*.SLDBAK
+*.swp
+*.tmp
+*.bak
 desktop.ini
 Thumbs.db
 __pycache__/
