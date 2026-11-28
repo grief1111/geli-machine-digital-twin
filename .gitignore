@@ -64,6 +64,8 @@ SWDebugLog_*.txt
 *.swp
 *.tmp
 *.bak
+*.bak_*
+*.info
 desktop.ini
 Thumbs.db
 __pycache__/

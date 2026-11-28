@@ -16,32 +16,61 @@ except ImportError:
 
 # 脚本在 _工具 子目录，项目根目录为上一级
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PLC_DIR = os.path.join(ROOT, "01_PLC程序")
 OUT = os.path.join(ROOT, "MD文档合集.html")
 
-groups = [
-    ("思路文档", [
-        ("蛤蜊机数字孪生改进思路", os.path.join(ROOT, "06_思路文档", "蛤蜊机数字孪生改进思路.md")),
-    ]),
-    ("PLC 工程文档", [
-        ("会话总结", os.path.join(PLC_DIR, "会话总结.md")),
-        ("IO 清单与 PLC 选型", os.path.join(PLC_DIR, "蛤蜊机_IO清单与PLC选型.md")),
-        ("PLC 变量总表", os.path.join(PLC_DIR, "PLC变量总表.md")),
-        ("材料清单", os.path.join(PLC_DIR, "材料清单.md")),
-        ("PLC 编程架构与接线指南", os.path.join(PLC_DIR, "PLC编程架构与接线指南.md")),
-        ("梯形图设计", os.path.join(PLC_DIR, "梯形图设计.md")),
-        ("NX-MCD 硬件在环完整技术方案", os.path.join(PLC_DIR, "NX-MCD_硬件在环_完整技术方案.md")),
-        ("HIL 符合性结论", os.path.join(PLC_DIR, "HIL符合性结论.md")),
-        ("架构审查报告", os.path.join(PLC_DIR, "架构审查报告.md")),
-        ("梯形图-架构对齐报告", os.path.join(PLC_DIR, "梯形图-架构对齐报告.md")),
-        ("验收报告", os.path.join(PLC_DIR, "验收报告.md")),
-        ("验收复核 plc-engineer", os.path.join(PLC_DIR, "验收复核_plc-engineer.md")),
-        ("S7-1500 仿真迁移指南", os.path.join(PLC_DIR, "S7-1500仿真迁移指南.md")),
-    ]),
-    ("归档说明", [
-        ("归档说明", os.path.join(ROOT, "归档说明.md")),
-    ]),
+# 大类划分：目录前缀 -> 合集分组名（新增模块文档后放入对应目录即可自动归入）
+GROUP_DIRS = [
+    ("思路文档", ["06_思路文档"]),
+    ("PLC 程序", ["01_PLC程序"]),
+    ("SW 机械模型", ["02_SW机械模型"]),
+    ("NX 数字孪生仿真", ["03_NX数字孪生仿真"]),
+    ("数据库", ["04_数据库"]),
+    ("项目资料", ["05_项目资料"]),
 ]
+# 根目录单列说明文档
+ROOT_DOCS = [
+    ("归档说明", os.path.join(ROOT, "归档说明.md")),
+]
+
+# 不纳入合集的文件（各目录占位 README、根目录说明等）
+EXCLUDE_FILES = {"README.md", "归档说明.md"}
+
+
+def md_title(path, fallback):
+    """取 MD 一级标题作为文档名，取不到用文件名。"""
+    try:
+        for line in open(path, encoding="utf-8"):
+            line = line.strip()
+            if line.startswith("# "):
+                return line[2:].strip() or fallback
+    except OSError:
+        pass
+    return fallback
+
+
+def scan_group(dirs):
+    """扫描给定目录下的所有 .md，返回 [(标题, 路径), ...]，按文件名排序。"""
+    out = []
+    for d in dirs:
+        base = os.path.join(ROOT, d)
+        if not os.path.isdir(base):
+            continue
+        for dirpath, _, files in os.walk(base):
+            for fn in sorted(files):
+                if not fn.lower().endswith(".md") or fn in EXCLUDE_FILES:
+                    continue
+                full = os.path.join(dirpath, fn)
+                out.append((md_title(full, os.path.splitext(fn)[0]), full))
+    out.sort(key=lambda x: x[0])
+    return out
+
+
+groups = []
+for gname, dirs in GROUP_DIRS:
+    docs = scan_group(dirs)
+    if docs:
+        groups.append((gname, docs))
+groups.append(("归档说明", ROOT_DOCS))
 
 md = markdown.Markdown(extensions=["tables", "fenced_code", "toc"])
 
