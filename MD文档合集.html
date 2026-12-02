@@ -47,7 +47,7 @@ a{color:var(--accent)}
 strong{font-weight:600}
 </style></head>
 <body>
-<header>蛤蜊机数字孪生项目 · MD 文档合集<small>共 15 份，离线本地浏览</small></header>
+<header>蛤蜊机数字孪生项目 · MD 文档合集<small>共 16 份，离线本地浏览</small></header>
 <div class="wrap">
 <nav><div class="nav-group">思路文档</div>
 <div class="nav-item collapsed" data-doc="doc0"><div class="nav-row"><span class="arrow"></span><a class="nav-doc" href="#doc0" data-target="doc0">蛤蜊机数字孪生挑战赛 · 改进思路（初稿，待补充）</a></div><ul class="sub"><li class="lv2"><a href="#2026-11-27" data-doc="doc0" data-anchor="2026-11-27">〇、已确认信息（2026-11-27 核实）</a></li>
@@ -70,6 +70,7 @@ strong{font-weight:600}
 <li class="lv3"><a href="#c" data-doc="doc0" data-anchor="c">C. 清洗与暂存下料模块（备选，实测问题：下料易卡料，已优化一版）</a></li>
 <li class="lv3"><a href="#d" data-doc="doc0" data-anchor="d">D. 单向阀（小改进备选）</a></li>
 <li class="lv3"><a href="#e-120-kg" data-doc="doc0" data-anchor="e-120-kg">E. 整机轻量化（配合 ≤120 kg 指标）</a></li>
+<li class="lv3"><a href="#f-2026-12-02-03_nx657-19694-mbmd5" data-doc="doc0" data-anchor="f-2026-12-02-03_nx657-19694-mbmd5">F. 已归档仿真验证产物（2026-12-02，桌面「改进分析」全量复制到 03_NX数字孪生仿真/改进分析/，657 文件 / 1969.4 MB，MD5 校验一致）</a></li>
 <li class="lv2"><a href="#ai" data-doc="doc0" data-anchor="ai">五、AI 结合点（分层落地，避免空喊&quot;深度学习&quot;）</a></li>
 <li class="lv3"><a href="#1" data-doc="doc0" data-anchor="1">1. 首期（零新增硬件，可在孪生体/上位机落地）</a></li>
 <li class="lv3"><a href="#2" data-doc="doc0" data-anchor="2">2. 二期（待预算/样机验证后，需新增硬件）</a></li>
@@ -386,7 +387,10 @@ strong{font-weight:600}
 <div class="nav-item collapsed" data-doc="doc14"><div class="nav-row"><span class="arrow"></span><a class="nav-doc" href="#doc14" data-target="doc14">归档说明</a></div><ul class="sub"><li class="lv2"><a href="#_1" data-doc="doc14" data-anchor="_1">一、目录结构与来源</a></li>
 <li class="lv2"><a href="#2026-11-27" data-doc="doc14" data-anchor="2026-11-27">二、项目基本盘（拍板口径，2026-11-27）</a></li>
 <li class="lv2"><a href="#_2" data-doc="doc14" data-anchor="_2">三、排除项（不属于本项目，未归档）</a></li>
-<li class="lv2"><a href="#_3" data-doc="doc14" data-anchor="_3">四、后续同步规则</a></li></ul></div></nav>
+<li class="lv2"><a href="#_3" data-doc="doc14" data-anchor="_3">四、后续同步规则</a></li></ul></div>
+<div class="nav-item collapsed" data-doc="doc15"><div class="nav-row"><span class="arrow"></span><a class="nav-doc" href="#doc15" data-target="doc15">更新日志</a></div><ul class="sub"><li class="lv2"><a href="#2026-12-02" data-doc="doc15" data-anchor="2026-12-02">2026-12-02</a></li>
+<li class="lv3"><a href="#nx" data-doc="doc15" data-anchor="nx">上传 NX「改进分析」仿真结论产物（图片 / 帧图 / 运动数据）</a></li>
+<li class="lv3"><a href="#2026-11-28" data-doc="doc15" data-anchor="2026-11-28">历史归档（首次建库，2026-11-28）</a></li></ul></div></nav>
 <main><section id="doc0" class="doc" data-title="蛤蜊机数字孪生挑战赛 · 改进思路（初稿，待补充）"><div class="doc-meta">06_思路文档\蛤蜊机数字孪生改进思路.md</div><h1 id="_1">蛤蜊机数字孪生挑战赛 · 改进思路（初稿，待补充）</h1>
 <blockquote>
 <p>参考材料：①《数字孪生-仿生青蛙-山东大学》说明书；②第5号通知（2027 数字孪生设计挑战赛赛季）；③《说明书2.docx》（蓝鲜智解·高效蛤蜊脱壳分离机，详细版）；④青大《朝天椒采收机第二阶段报告》（同校同指导教师范例，技术栈参照）；⑤报名表、作品简介。
@@ -658,6 +662,41 @@ strong{font-weight:600}
 <ul>
 <li>机架/承力件拓扑优化（如 Altair Inspire 思路），去冗余材料；非承力件选铝合金/工程塑料。</li>
 </ul>
+<h3 id="f-2026-12-02-03_nx657-19694-mbmd5">F. 已归档仿真验证产物（2026-12-02，桌面「改进分析」全量复制到 <code>03_NX数字孪生仿真/改进分析/</code>，657 文件 / 1969.4 MB，MD5 校验一致）</h3>
+<p>对应 A/B/C 三个候选模块，已完成<strong>原模型 vs 改进模型</strong>的仿真对比：</p>
+<table>
+<thead>
+<tr>
+<th>对应模块</th>
+<th>归档子目录</th>
+<th>仿真内容</th>
+<th>可引用结论产物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B 加热开壳</td>
+<td><code>仿真分析-加热模块/</code></td>
+<td>加热箱 CFD：原模型 / 改进模型两套工程；流体平均温度、换热量（对流）、表面热通量、质量流量</td>
+<td><code>原模型数据/</code>、<code>改进数据/</code> 内温度/换热量/质量流量截图（png/jpg）、目标图 xlsx、动画 avi</td>
+</tr>
+<tr>
+<td>C 清洗暂存下料</td>
+<td><code>仿真分析暂存模块/</code></td>
+<td>暂存箱齿轮齿条移动板运动仿真：原模型 / 改进模型；位移、导轨槽限制力</td>
+<td>原/改进位移图、导轨限制力图、掉落示意图；NX <code>.sim/.minf/.minp/.mres</code> 工程文件</td>
+</tr>
+<tr>
+<td>A 滚筒筛分离</td>
+<td><code>滚筒筛改进/</code></td>
+<td>原模型 / 改进模型对比</td>
+<td><code>原模型.png</code>、<code>改进模型.png</code></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>注意：以上为<strong>仿真层面</strong>的改进前后对比；第二阶段"改进前后比对"还需补样机实测的开壳率、出肉率、分离纯度、破损率、卡料次数等量化指标（见第八节）。目录内 <code>$rpr_data/hist</code>、<code>$results_tmp</code>、<code>LID*.prt</code> 为求解器可再生的历史版本与网格分片缓存。</p>
+</blockquote>
 <hr />
 <h2 id="ai">五、AI 结合点（分层落地，避免空喊"深度学习"）</h2>
 <blockquote>
@@ -731,7 +770,7 @@ strong{font-weight:600}
 </ul>
 <h3 id="_10">仍需补充/拍板</h3>
 <ol>
-<li><strong>两处已改进结构的具体改动与实测数据</strong>：滚筒筛（筛网孔径/孔型、挡板、倾角、转速）和进料口/下料（齿槽、移动板、导向间隙）具体改了什么？优化后有无开壳率、出肉率、分离纯度、破损率、卡料次数等实测数据，或照片/视频？——这是第二阶段"改进前后比对"硬指标的素材。</li>
+<li><strong>两处已改进结构的具体改动与实测数据</strong>：滚筒筛（筛网孔径/孔型、挡板、倾角、转速）和进料口/下料（齿槽、移动板、导向间隙）具体改了什么？<strong>仿真层面</strong>的原模型/改进模型对比图、位移图、温度/换热量/流量曲线与动画已归档到 <code>03_NX数字孪生仿真/改进分析/</code>（见第四节 F）；仍缺<strong>样机实测</strong>的开壳率、出肉率、分离纯度、破损率、卡料次数等量化数据，或实物照片/视频——这是第二阶段"改进前后比对"硬指标的素材。</li>
 <li><strong>温控阈值/量程重定</strong>：保留温度传感器，但蒸汽方案下 90/85/98℃ 水浴值作废；测腔温需换 -50~200℃ PT100 并重定阈值，测产汽水温则按实测重定；采购前确认传感器安装位置（水箱还是加热腔）。</li>
 <li><strong>工程文档按新机械口径回改</strong>：I/O 表、DO 点、接触器、电机清单仍是旧两带+独立毛刷口径，需同步为一条带、带刷共电机。</li>
 <li><strong>参赛资格与类别</strong>：属"水产品初加工"；是常规赛获奖作品报名，还是企业选题/微专业选题？</li>
@@ -10885,7 +10924,33 @@ FC_IO_Out()         ← DB_Out → 端子
 <li>同步时复制（不剪切、不删桌面原文件）；同名文件以较新版本为准并保留旧版后缀日期。</li>
 <li>模型文件夹有更新时，整目录覆盖同步并核对文件数/大小。</li>
 <li>思路文档更新后，同步覆盖 <code>06_思路文档</code> 内的 <code>.md</code>。</li>
-</ol></section></main>
+</ol></section>
+<section id="doc15" class="doc" data-title="更新日志"><div class="doc-meta">更新日志.md</div><h1 id="_1">更新日志</h1>
+<blockquote>
+<p>本文件记录仓库每次文件变更：按<strong>日期</strong>倒序排列（最新在前），注明改动模块、新增/修改/删除的文件与原因。后续每次提交前由助手统一追加一条，成员也可在自己提交时补充。</p>
+</blockquote>
+<h2 id="2026-12-02">2026-12-02</h2>
+<h3 id="nx">上传 NX「改进分析」仿真结论产物（图片 / 帧图 / 运动数据）</h3>
+<ul>
+<li><strong>新增目录</strong>：<code>03_NX数字孪生仿真/改进分析/</code>（加热模块 CFD、暂存模块运动仿真、滚筒筛改进对比三套）。</li>
+<li><strong>入库文件（24 个，约 5.4 MB）</strong>：</li>
+<li>结论截图与对比图：加热箱原/改进模型的温度、换热量、质量流量、表面热通量 png/jpg；暂存箱原/改进位移图、导轨限制力图、掉落示意图；滚筒筛原/改进对比图。</li>
+<li>视频替代帧：每个含动画的目录各抽一帧，存为 <code>动画预览_帧.jpg</code>（共 4 张，限宽 1280、JPEG 质量 80）。</li>
+<li>运动数据：暂存模块改进/原模型位移-时间曲线 <code>improved_motion.csv</code>、<code>baffle_z.csv</code>。</li>
+<li><strong>未入库（仅保留本地目录层级，可由仿真工程重新生成）</strong>：</li>
+<li>模型二进制：NX <code>.prt</code>、SW <code>.SLDPRT/.SLDASM</code>。</li>
+<li>求解缓存与中间件：<code>.sim/.minf/.minp/.mres/.fld/.res/.plot/.gdb/.geom/.fbd/.cpt/.cv_mm/.cv_int/.par_val/.wall_ph/.wall_tr/.nb_bricks/.simpl_int/.ps_data</code>、<code>$rpr_data/</code>、<code>$results_tmp/</code>。</li>
+<li>仿真目标数据表 <code>.xlsx</code>、求解器告警/元信息 <code>calculation_warnings.txt</code>、工程临时页 <code>*_project_folders.html</code>。</li>
+<li>视频原件 <code>.avi</code>（体积大，不上传仓库；以同目录 <code>动画预览_帧.jpg</code> 代替）。</li>
+<li><strong>规则更新</strong>：<code>.gitignore</code> 增补 NX 仿真工程/模型/缓存/目标图的忽略规则；<code>.gitattributes</code> 维持 LFS 跟踪。</li>
+<li><strong>文档同步</strong>：<code>03_NX数字孪生仿真/README.md</code>、<code>06_思路文档/蛤蜊机数字孪生改进思路.md</code> 补充「已归档仿真验证产物」说明；<code>MD文档合集.html</code> 重新生成。</li>
+</ul>
+<h3 id="2026-11-28">历史归档（首次建库，2026-11-28）</h3>
+<ul>
+<li>建立仓库并按四大分工整理模块目录：<code>01_PLC程序</code>、<code>02_SW机械模型</code>、<code>03_NX数字孪生仿真</code>、<code>04_数据库</code>、<code>05_项目资料</code>、<code>06_思路文档</code>、<code>_工具</code>。</li>
+<li>接入 Git LFS 管理模型/压缩包/办公文档；上传 PLC 工程文档与博途 V18 工程、零件清单与数据库备份、说明书/报名表/范例报告/赛事通知、思路文档与参考预览图。</li>
+<li>编写 README、分工表、文件归类与新增流程；合集脚本改为按模块自动扫描分组。</li>
+</ul></section></main>
 </div>
 <script>
 const docs=[...document.querySelectorAll('.doc')];

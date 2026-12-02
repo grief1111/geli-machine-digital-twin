@@ -30,10 +30,11 @@ GROUP_DIRS = [
 # 根目录单列说明文档
 ROOT_DOCS = [
     ("归档说明", os.path.join(ROOT, "归档说明.md")),
+    ("更新日志", os.path.join(ROOT, "更新日志.md")),
 ]
 
 # 不纳入合集的文件（各目录占位 README、根目录说明等）
-EXCLUDE_FILES = {"README.md", "归档说明.md"}
+EXCLUDE_FILES = {"README.md", "归档说明.md", "更新日志.md"}
 
 
 def md_title(path, fallback):
